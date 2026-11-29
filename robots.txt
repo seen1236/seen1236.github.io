@@ -15,4 +15,4 @@ Allow: /
 User-agent: AdsBot-Google
 Allow: /
 
-Sitemap: https://s.jirayu.net/sitemap.xml
+Sitemap: https://seen1236.github.io/sitemap.xml

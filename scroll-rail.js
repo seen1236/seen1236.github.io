@@ -86,7 +86,7 @@
     var maxY = Math.max(0, dragHeight - size);
     var y = clamp(clientY - dragTop - grabOffset, 0, maxY);
     thumb.style.transform = 'translate3d(0,' + Math.round((maxY > 0 ? y : 0) * 100) / 100 + 'px,0)';
-    window.scrollTo(0, maxY > 0 ? (y / maxY) * dragMaxScroll : 0);
+    window.scrollTo({ top: maxY > 0 ? (y / maxY) * dragMaxScroll : 0, left: 0, behavior: 'instant' });
   }
 
   rail.addEventListener('pointerdown', function (e) {
